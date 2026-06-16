@@ -15,7 +15,7 @@
 
 ### 🚀 Current Focus
 
-I am currently developing and structuring my core open-source automation frameworks. Check back soon or watch this space for:
+I am currently developing and structuring my core open-source automation framework. Check back soon or watch this space for:
 
 * **`java-selenium-ui-api-automation`** — A classic robust framework using Java, Selenium WebDriver, and JUnit 5/TestNG.
 
