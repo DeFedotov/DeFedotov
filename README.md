@@ -17,13 +17,7 @@
 
 I am currently developing and structuring my core open-source automation frameworks. Check back soon or watch this space for:
 
-* **`java-selenium-ui-api-automation`** — A classic robust framework using Java, Selenium WebDriver, and JUnit 5/TestNG, UI & API tests.
-
----
-
-### ⚙️ My Approach to QA
-* **Clean Code Over Everything:** Writing tests that are easy to read, debug, and maintain for the whole team.
-* **CI/CD Integration:** Moving beyond local execution — ensuring tests run automatically on every commit to provide fast feedback loops.
+* **`java-selenium-ui-api-automation`** — A classic robust framework using Java, Selenium WebDriver, and JUnit 5/TestNG.
 
 ---
 
