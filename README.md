@@ -7,7 +7,7 @@
 ### 🛠️ Tech Stack & Tools
 
 * **Languages:** Java
-* **UI Automation:** Selenium WebDriver
+* **UI Automation:** Selenium WebDriver, Playwright
 * **API Testing:** Postman, Newman, REST Assured (Java)
 * **CI/CD & Tools:** GitHub Actions, Git
 
